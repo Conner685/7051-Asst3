@@ -3,8 +3,8 @@ using UnityEngine.InputSystem;
 public class FogToggle : MonoBehaviour
 {
     private bool isFoggy;
-    private float noFogValue = 0f;
-    private float fogValue = 1f;
+    private const float noFogValue = 0f;
+    private const float fogValue = 1f;
 
     void Start()
     {
