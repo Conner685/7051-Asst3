@@ -26,4 +26,6 @@ public class DayNightToggle : MonoBehaviour
         float day = isDay ? 1f : 0f;
         Shader.SetGlobalFloat("_DayNight", day);
     }
+
+    public bool IsDay => isDay;
 }

@@ -20,4 +20,6 @@ public class FogToggle : MonoBehaviour
             Shader.SetGlobalFloat("_FogOn", isFoggy ? fogValue : noFogValue);
         }
     }
+
+    public bool IsFoggy => isFoggy;
 }
