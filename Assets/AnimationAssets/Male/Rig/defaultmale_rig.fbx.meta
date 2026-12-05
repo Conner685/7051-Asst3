@@ -154,7 +154,7 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: DefaultMale_Mat1
-    second: {fileID: 2100000, guid: d7f8b496adee38e4a9edc877d5939f5b, type: 2}
+    second: {fileID: 2100000, guid: 5c44ac75113d455695c9750a14e8dec5, type: 2}
   materials:
     importMaterials: 0
     materialName: 0
