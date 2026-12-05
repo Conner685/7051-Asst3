@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 [DisallowMultipleComponent]
 public class RoundManager : MonoBehaviour
@@ -127,7 +128,7 @@ public class RoundManager : MonoBehaviour
     private IEnumerator NextRoundAfterAnnouncement()
     {
         yield return new WaitForSeconds(announcementDuration);
-        BeginRound();
+        SceneManager.LoadScene("SampleScene");
     }
 
     private void BeginRound()
