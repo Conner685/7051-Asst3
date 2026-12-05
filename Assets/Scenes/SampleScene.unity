@@ -2308,6 +2308,7 @@ GameObject:
   - component: {fileID: 1847601150}
   - component: {fileID: 1847601151}
   - component: {fileID: 1847601152}
+  - component: {fileID: 1847601153}
   m_Layer: 0
   m_Name: WorldManager
   m_TagString: Untagged
@@ -2413,6 +2414,21 @@ MonoBehaviour:
   respawnVolume: 1
   player: {fileID: 620977728}
   minDistanceFromPlayer: 8
+--- !u!114 &1847601153
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1847601145}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f09862c14cfd6c46adcb8013a69b315, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveManager
+  scoreManager: {fileID: 1847601151}
+  playerPosition: {fileID: 620977728}
+  enemyPosition: {fileID: 4001369446685176884}
 --- !u!4 &2046769420 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 400136, guid: 20d97ea0953936148b25caa82b5e14f9, type: 3}
@@ -2776,6 +2792,11 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 7639143817107732809}
   m_SourcePrefab: {fileID: 100100000, guid: 34e0c0478273ba845ab029d21cb52a79, type: 3}
+--- !u!4 &4001369446685176884 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3920417089344579293, guid: 34e0c0478273ba845ab029d21cb52a79, type: 3}
+  m_PrefabInstance: {fileID: 4001369446685176883}
+  m_PrefabAsset: {fileID: 0}
 --- !u!195 &7639143817107732805
 NavMeshAgent:
   m_ObjectHideFlags: 0

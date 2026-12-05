@@ -21,4 +21,13 @@ public class ScoreManager : MonoBehaviour
         scoreNumber++;
         scoreText.text = $"Score: {scoreNumber}";
     }
+    public void SetScore(int score)
+    {
+        scoreNumber = score;
+        scoreText.text = $"Score: {scoreNumber}";
+    }
+    public int GetScore()
+    { 
+        return scoreNumber;
+    }
 }
