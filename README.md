@@ -58,4 +58,5 @@ A round lasts 60 seconds. After the winner is announced, the game returns to the
 - Day music (`Assets/Audio/andriih-morning-good-morning-music-639623.mp3`): Music by [Andrii Hroza](https://pixabay.com/users/andriih-56549121/) from [Pixabay](https://pixabay.com/) (Pixabay Content License).
 - Night music (`Assets/Audio/sutton-cinematic-dark-music-627232.mp3`): Music by [Sutton Marek](https://pixabay.com/users/sutton-cinematic-54886804/) from [Pixabay](https://pixabay.com/) (Pixabay Content License).
 - Door: [Free Wood Door Pack](https://assetstore.unity.com/packages/3d/props/interior/free-wood-door-pack-280509) from the Unity Asset Store (`Assets/Free Wood Door Pack`).
-- Pong mini-game: our Assignment 1 Pong game (`Assets/Pong`).
+- Maze: Conner's Assignment 2 maze game, used as the base for this assignment.
+- Pong mini-game: Diana's Assignment 1 Pong game (`Assets/Pong`).
