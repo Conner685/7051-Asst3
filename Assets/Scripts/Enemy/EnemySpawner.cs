@@ -24,19 +24,10 @@ public class EnemySpawner : MonoBehaviour
 
         Vector3 spot = PickRandomSpot();
 
-        // Switch on first: a NavMeshAgent can only Warp while it is active.
         enemy.SetActive(true);
         enemy.GetComponent<NavMeshAgent>().Warp(spot);
-
-        // Played at the camera (where the listener is), not at the spawn spot:
-        // the spot is always at least minDistanceFromPlayer away, and a 3D
-        // sound that far off fades to almost nothing.
         AudioSource.PlayClipAtPoint(respawnSound, Camera.main.transform.position, respawnVolume);
     }
-
-    // The centre of a random triangle of the baked NavMesh is always on
-    // walkable maze floor. Tries to stay away from the player; if every try
-    // lands too close, it keeps the farthest one it found.
     private Vector3 PickRandomSpot()
     {
         NavMeshTriangulation navMesh = NavMesh.CalculateTriangulation();
